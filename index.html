@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#070811">
 <meta name="description" content="NEXORA – kostenloser Open-Source Desktop-Hub. Die erste Early-Beta ist in Vorbereitung.">
 <title>NEXORA — Your digital space.</title>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/nexora-icon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"><script defer src="app.js"></script>
@@ -13,7 +13,7 @@
 <body>
 <div class="grain"></div><div class="orb orb-a"></div><div class="orb orb-b"></div>
 <header class="header">
- <a class="brand" href="#home"><span class="logo">N<span>✳</span></span><span>NEXORA<small>YOUR DIGITAL SPACE</small></span></a>
+ <a class="brand" href="#home"><img class="brand-icon" src="assets/nexora-icon.png" alt="NEXORA Logo"><span>NEXORA<small>YOUR DIGITAL SPACE</small></span></a>
  <button class="menu" aria-label="Menü öffnen" aria-expanded="false"><i></i><i></i></button>
  <nav class="nav"><a href="#features">Features</a><a href="#preview">Einblick</a><a href="#downloads">Downloads</a><a href="#support">Support</a><a class="nav-github" href="#opensource">Open Source <b>↗</b></a></nav>
 </header>
@@ -28,7 +28,7 @@
   <div class="hero-facts"><span><b>€0</b> dauerhaft kostenlos geplant</span><span class="fact-line"></span><span><b>∞</b> Möglichkeiten</span></div>
  </div>
  <div class="hero-right reveal">
-  <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit-core"><div class="core-symbol">N</div><span>NEXORA CORE</span></div>
+  <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit-core"><img class="core-symbol-img" src="assets/nexora-icon.png" alt="NEXORA Icon"><span>NEXORA CORE</span></div>
   <div class="float-label label-a"><span class="tiny-icon violet">⌕</span><div><b>Quick search</b><small>Alles direkt finden</small></div><kbd>CTRL K</kbd></div>
   <div class="float-label label-b"><span class="tiny-icon cyan">▦</span><div><b>Tool library</b><small>Ein Platz für alles</small></div><span class="signal"></span></div>
   <div class="float-label label-c"><span class="tiny-icon green">◇</span><div><b>Open source</b><small>Transparent & frei</small></div></div>
@@ -42,13 +42,13 @@
  <div class="feature-layout">
   <article class="feature feature-main reveal"><div class="feature-visual search-visual"><div class="searchbar"><span>⌕</span> Was möchtest du erledigen?<kbd>Ctrl K</kbd></div><div class="suggestions"><div><i>⌘</i><span>System-Tools</span><small>TOOLS</small></div><div><i>▤</i><span>Datei-Helfer</span><small>TOOLS</small></div><div><i>✧</i><span>Produktivität</span><small>TOOLS</small></div></div></div><div class="feature-meta">01 / FIND YOUR FLOW</div><h3>Finde es sofort.</h3><p>Eine zentrale Suche und sinnvolle Kategorien bringen dich direkt zur passenden Funktion.</p></article>
   <article class="feature reveal"><div class="feature-visual tiles-visual"><div class="tile t1">⌘<small>SYSTEM</small></div><div class="tile t2">▤<small>FILES</small></div><div class="tile t3">◷<small>FOCUS</small></div><div class="tile t4">✧<small>TOOLS</small></div></div><div class="feature-meta">02 / ONE HOME</div><h3>Alles an einem Ort.</h3><p>Ein aufgeräumter Workspace statt verstreuter Mini-Programme.</p></article>
-  <article class="feature reveal"><div class="feature-visual profile-visual"><div class="profile-card"><div class="profile-avatar">N</div><div><b>Dein Workspace</b><small>Deine Einstellungen · dein Stil</small></div><span>•••</span></div><div class="profile-lines"><i></i><i></i><i></i></div></div><div class="feature-meta">03 / MAKE IT YOURS</div><h3>Dein Bereich.</h3><p>Geplant sind persönliche Einstellungen und ein lokales Profil.</p></article>
+  <article class="feature reveal"><div class="feature-visual profile-visual"><div class="profile-card"><img class="profile-avatar" src="assets/nexora-icon.png" alt=""><div><b>Dein Workspace</b><small>Deine Einstellungen · dein Stil</small></div><span>•••</span></div><div class="profile-lines"><i></i><i></i><i></i></div></div><div class="feature-meta">03 / MAKE IT YOURS</div><h3>Dein Bereich.</h3><p>Geplant sind persönliche Einstellungen und ein lokales Profil.</p></article>
  </div>
 </section>
 
 <section class="preview-section" id="preview"><div class="wrap preview-wrap">
  <div class="preview-copy reveal"><div class="eyebrow">02 — A FIRST LOOK</div><h2>Eine Idee wird<br><em>zur Oberfläche.</em></h2><p>Das hier ist ein Design-Konzept für die geplante Desktop-App. Die echte Early-Beta kann sich optisch und funktional noch verändern.</p><div class="preview-points"><span>✦ Klare Navigation</span><span>✦ Schneller Zugriff</span><span>✦ Fokus auf Nutzbarkeit</span></div></div>
- <div class="desktop-shot reveal"><div class="desktop-bar"><div class="desktop-brand"><span>N</span> NEXORA</div><div class="desktop-dots"><i></i><i></i><i></i></div></div><div class="desktop-content"><aside><div class="selected">⌂ <span>Home</span></div><div>◈ <span>All tools</span></div><div>◷ <span>Recent</span></div><div>⚙ <span>Settings</span></div><div class="user"><span class="userpic">N</span> Your profile</div></aside><div class="dash"><div class="dash-tag">YOUR WORKSPACE <span>● PREVIEW</span></div><h3>Good to see you.</h3><p>What would you like to do today?</p><div class="dash-search">⌕ Search for a tool... <kbd>CTRL K</kbd></div><div class="dash-title">QUICK ACCESS</div><div class="dash-grid"><div><i>⌘</i><b>System</b><small>Device utilities</small></div><div><i>▤</i><b>Files</b><small>File helpers</small></div><div><i>◷</i><b>Focus</b><small>Stay productive</small></div><div><i>✧</i><b>Utilities</b><small>Everyday tools</small></div></div></div></div></div>
+ <div class="desktop-shot reveal"><div class="desktop-bar"><div class="desktop-brand"><img src="assets/nexora-icon.png" alt=""> NEXORA</div><div class="desktop-dots"><i></i><i></i><i></i></div></div><div class="desktop-content"><aside><div class="selected">⌂ <span>Home</span></div><div>◈ <span>All tools</span></div><div>◷ <span>Recent</span></div><div>⚙ <span>Settings</span></div><div class="user"><img class="userpic" src="assets/nexora-icon.png" alt=""> Your profile</div></aside><div class="dash"><div class="dash-tag">YOUR WORKSPACE <span>● PREVIEW</span></div><h3>Good to see you.</h3><p>What would you like to do today?</p><div class="dash-search">⌕ Search for a tool... <kbd>CTRL K</kbd></div><div class="dash-title">QUICK ACCESS</div><div class="dash-grid"><div><i>⌘</i><b>System</b><small>Device utilities</small></div><div><i>▤</i><b>Files</b><small>File helpers</small></div><div><i>◷</i><b>Focus</b><small>Stay productive</small></div><div><i>✧</i><b>Utilities</b><small>Everyday tools</small></div></div></div></div></div>
  </div></section>
 
 <section class="section wrap" id="opensource">
@@ -57,7 +57,7 @@
 
 <section class="download-section" id="downloads"><div class="wrap download-wrap">
  <div class="download-heading reveal"><div class="eyebrow">04 — GET NEXORA</div><h2>Der Anfang ist<br><em>in Sicht.</em></h2><p>Die erste Early-Beta ist Teil des Plans. Sobald ein getesteter Build bereitsteht, findest du ihn hier – mit Versionshinweisen und Installationsinfos.</p></div>
- <div class="download-card reveal"><div class="download-card-top"><div class="beta-icon">N<span>✳</span></div><div><div class="beta-label"><span class="beta-pill">EARLY BETA</span><span class="beta-version">FIRST PUBLIC BUILD</span></div><h3>NEXORA for Windows</h3><p>Die erste Testversion · Details folgen</p></div></div><div class="download-divider"></div><div class="download-details"><span><small>PLATTFORM</small><b>Windows</b></span><span><small>PREIS</small><b>Free · €0</b></span><span><small>STATUS</small><b class="pending">Release in Vorbereitung</b></span></div><div class="download-actions"><a class="btn disabled" href="#downloads" aria-disabled="true">Download noch nicht verfügbar <span>↗</span></a><span class="safe-note">Kein Installer veröffentlicht – bitte keine fremden Downloads verwenden.</span></div></div>
+ <div class="download-card reveal"><div class="download-card-top"><img class="beta-icon" src="assets/nexora-icon.png" alt="NEXORA App-Icon"><div><div class="beta-label"><span class="beta-pill">EARLY BETA</span><span class="beta-version">FIRST PUBLIC BUILD</span></div><h3>NEXORA for Windows</h3><p>Die erste Testversion · Details folgen</p></div></div><div class="download-divider"></div><div class="download-details"><span><small>PLATTFORM</small><b>Windows</b></span><span><small>PREIS</small><b>Free · €0</b></span><span><small>STATUS</small><b class="pending">Release in Vorbereitung</b></span></div><div class="download-actions"><a class="btn disabled" href="#downloads" aria-disabled="true">Download noch nicht verfügbar <span>↗</span></a><span class="safe-note">Kein Installer veröffentlicht – bitte keine fremden Downloads verwenden.</span></div></div>
  </div></section>
 
 <section class="section wrap support-section" id="support"><div class="section-top reveal"><div><div class="eyebrow">05 — WE'RE HERE TO HELP</div><h2>Fragen? <em>Gute Idee.</em></h2></div><p>Du möchtest einen Fehler melden, eine Funktion vorschlagen oder mehr über das Projekt erfahren? Hier sind die geplanten Support-Wege.</p></div>
@@ -66,5 +66,5 @@
 </section>
 <section class="final-cta"><div class="wrap final-inner reveal"><div class="eyebrow">THE FUTURE IS A WORK IN PROGRESS</div><h2>Mach Platz für<br><em>NEXORA.</em></h2><p>Kostenlos geplant. Offen entwickelt. Mit Raum zum Wachsen.</p><a class="btn primary" href="#downloads">Zur Early-Beta <span>↗</span></a></div></section>
 </main>
-<footer class="footer"><div class="wrap footer-main"><a class="brand" href="#home"><span class="logo">N<span>✳</span></span><span>NEXORA<small>YOUR DIGITAL SPACE</small></span></a><p>Ein unabhängiges Open-Source-Projekt in Entwicklung.</p><a href="#home" class="back">Back to top ↑</a></div><div class="wrap footer-bottom"><span>© 2026 NEXORA. Made for curious minds.</span><span>FREE BY DESIGN <b>✳</b></span></div></footer>
+<footer class="footer"><div class="wrap footer-main"><a class="brand" href="#home"><img class="brand-icon" src="assets/nexora-icon.png" alt="NEXORA Logo"><span>NEXORA<small>YOUR DIGITAL SPACE</small></span></a><p>Ein unabhängiges Open-Source-Projekt in Entwicklung.</p><a href="#home" class="back">Back to top ↑</a></div><div class="wrap footer-bottom"><span>© 2026 NEXORA. Made for curious minds.</span><span>FREE BY DESIGN <b>✳</b></span></div></footer>
 </body></html>
